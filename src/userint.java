@@ -11,7 +11,7 @@ public class userint extends database {
    //to withdrw amount from bank account
     void withdraw(int a,int i){
         if(money[i]-a>0)
-            money[i]=money[i]-a;
+            money[i]= money[i]-a;
         else
             System.out.println("amount exceeds bank balance");
     }
